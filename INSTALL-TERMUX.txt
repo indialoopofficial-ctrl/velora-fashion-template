@@ -1,0 +1,10 @@
+VELORA TEMPLATE — TERMUX
+
+1. Extract into ~/velora-fashion-template
+2. cd ~/velora-fashion-template
+3. npm install --ignore-scripts
+4. npm run dev -- --host 0.0.0.0
+5. Open http://localhost:5173
+
+Production:
+npm run build
